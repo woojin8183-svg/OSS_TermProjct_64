@@ -39,6 +39,9 @@ py -3.14 main.py
 ## 사용 패키지
 - OpenCV 
 - NumPy
+
+- <img width="1917" height="1018" alt="screenshot" src="https://github.com/user-attachments/assets/8327b7e8-e83c-45a4-b7ae-8d06ec6e331a" />
+
 - Pillow
 
 ## 참고
