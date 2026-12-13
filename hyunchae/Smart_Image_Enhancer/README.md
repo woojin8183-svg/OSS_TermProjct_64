@@ -32,6 +32,14 @@ py -3.14 main.py
 
 <img width="1917" height="1018" alt="screenshot" src="https://github.com/user-attachments/assets/0480e224-1581-4383-bdd0-c29fbf263aca" />
 
+<img width="1917" height="1010" alt="screenshot2" src="https://github.com/user-attachments/assets/357d33f4-e236-4f10-8602-1243d3eec59d" />
+
+<img width="1917" height="1016" alt="screenshot3" src="https://github.com/user-attachments/assets/9289dc5d-fee6-4c5c-8f80-3a90ea4358ef" />
+
+## 완성본 
+
+<img width="4000" height="6000" alt="enhanced_image" src="https://github.com/user-attachments/assets/7b5b3d59-a057-4433-9fb8-7b6a223ede12" />
+
 ## 사용 방법
 1. 사진 불러오기를 눌러 이미지 파일을 선택합니다.
 2. 오른쪽 슬라이더로 밝기, 대비, 채도, 선명도를 조절합니다.
