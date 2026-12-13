@@ -2,6 +2,8 @@
 
 AI 프로그래밍 강의에서 random모듈을 배우고 가볍게 블랙잭파일을 만든적이 있습니다. 이번 기회에 퀄리티를 높이고 재대로 완성하고파 만들어봤습니다. 구조를 다시 정리하고 코드를 개선하는 일은 제가 직접하고 gui 부분에서는 ai의 도움을 받았습니다.
 
+[원본 코드](https://colab.research.google.com/drive/1IY2yGw3xQ8Y8Rn_fGyzRAabEGqV5fXQT?usp=sharing)
+
 기존 콘솔 기반 블랙잭 실습 코드를 모듈화(`card_playing`, `blackjack`, `ai_analyzer`, `gui`, `operate`)하고, `tkinter` GUI와 플레이어 의사결정 분석(정확도·리스크 감수·수익 추구 지표 및 플레이 스타일 분류) 기능을 추가한 오픈소스 블랙잭 프로젝트입니다.
 
 ## 주요 기능
@@ -26,10 +28,11 @@ AI 프로그래밍 강의에서 random모듈을 배우고 가볍게 블랙잭파
 1. **기본 환경 준비**: Python 3.10 이상 환경에서 실행합니다. `tkinter`, `statistics`, `random`은 Python 표준 라이브러리이므로 별도 설치 없이 사용할 수 있습니다.
 2. **프로그램 실행**: 본인 프로젝트 폴더에서 아래 명령어를 실행합니다.
 
+3. ![operate 실행 시 화면](playing_demo.png)
+
 
 초기 시드머니를 설정한 뒤 `Bet` 입력 후 `Start Round`를 누르고, `HIT` / `STAY` 버튼으로 라운드를 진행하면 우측 영역에서 지표와 플레이 스타일을 확인할 수 있습니다.
 3. **AI 코멘트 기능 사용 시 (선택)**: 플레이 도중 `AI Comment` 체크박스를 켜려면 `transformers` 및 백엔드 프레임워크(`torch` 등)가 설치되어 있어야 합니다. 미설치 상태에서도 게임과 수치 지표 분석은 그대로 동작합니다.
-
 
 ## 출처 및 라이선스
 
