@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Blackjack AI & Playstyle Analyzer
 
 AI 프로그래밍 강의에서 random모듈을 배우고 가볍게 블랙잭파일을 만든적이 있습니다. 이번 기회에 퀄리티를 높이고 재대로 완성하고파 만들어봤습니다. 구조를 다시 정리하고 코드를 개선하는 일은 제가 직접하고 gui 부분에서는 ai의 도움을 받았습니다.
@@ -38,3 +39,14 @@ AI 프로그래밍 강의에서 random모듈을 배우고 가볍게 블랙잭파
 * **외부 오픈소스 라이브러리 및 모델 (선택적 AI 코멘트 기능)**
 * Hugging Face `transformers`: https://huggingface.co/docs/transformers (Apache-2.0 License, https://github.com/huggingface/transformers/blob/main/LICENSE)
 * 기본 설정 모델 `gpt2`: https://huggingface.co/openai-community/gpt2 (MIT License, https://huggingface.co/openai-community/gpt2/blob/main/LICENSE)
+=======
+# OSS_TermProjct_64
+
+심우진:기존 콘솔 블랙잭 코드를 card_playing, blackjack, ai_analyzer, gui, operate로 모듈화해 tkinter GUI와 의사결정 정확도·리스크 감수·수익 추구 지표 분석을 구현했으며, 플레이 도중 Hugging Face 기반 AI 코멘트 기능을 ON/OFF 할 수 있다.
+
+이현채
+
+김상호
+
+홍지민
+>>>>>>> ec4af421fb0b98388cd727cfad496676ff861807
