@@ -30,6 +30,8 @@ Python 버전을 지정하려면 예를 들어 다음과 같이 실행합니다.
 py -3.14 main.py
 ```
 
+<img width="1917" height="1018" alt="screenshot" src="https://github.com/user-attachments/assets/0480e224-1581-4383-bdd0-c29fbf263aca" />
+
 ## 사용 방법
 1. 사진 불러오기를 눌러 이미지 파일을 선택합니다.
 2. 오른쪽 슬라이더로 밝기, 대비, 채도, 선명도를 조절합니다.
@@ -39,11 +41,9 @@ py -3.14 main.py
 ## 사용 패키지
 - OpenCV 
 - NumPy
-
-- <img width="1917" height="1018" alt="screenshot" src="https://github.com/user-attachments/assets/8327b7e8-e83c-45a4-b7ae-8d06ec6e331a" />
-
-- Pillow
-
+- pillow
+- Tkinter
+- 
 ## 참고
 - OpenCV: https://opencv.org/
 - Pillow: https://python-pillow.org/
